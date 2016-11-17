@@ -1,11 +1,11 @@
 [mindmajix](http://mindmajix.com/) is the globally professional in IT courses training which emphasize on hands-on experience with examples from real-time scenarios by experts.
 
 About Course:
-PEGA is an enterprise service application, it provides contact center desktop, case management for customer services, and data models mobile services. By using PEGA module employee’s work becomes as faster and easier. It rapidly responds to new business opportunities and challenges.
+[pega](http://mindmajix.com/pega-training) is an enterprise service application, it provides contact center desktop, case management for customer services, and data models mobile services. By using PEGA module employee’s work becomes as faster and easier. It rapidly responds to new business opportunities and challenges.
 
 PEGA acts as an Integrated development environment (IDE), it helps to build applications.PEGA tool is easy to develop any process.Pega runs on JDK Tool kit. It develops UI,data access logics, validation rules etc.This tool is used to reduce coding and build multilevel systems at enterprise level.
 
-PEGA tool is also known to be ‘PRPC’ Pega Rules Process Commander.
+PEGA[tool](http://mindmajix.com/pega-training) is also known to be ‘PRPC’ Pega Rules Process Commander.
 PRPC provides platform and interfaces to business analyst. Pega is a Business Management Tool.
 
 Course Curriculum:
@@ -13,14 +13,14 @@ Course Curriculum:
 •     	Data Modeling
 •     	Process Flow – Flow & Flow Actions, SLA
 •     	User Interface		
-•           Decision rules
+•       Decision rules
 •     	Declarative rules
 •     	Case Management
 •     	PRPC Database Concepts
-•           Activities
+•       Activities
 •     	Integration with external system
-.           Rule Management & Security
-.           Performance, PRPC Guardrails & Topics revision
+.       Rule Management & Security
+.       Performance, PRPC Guardrails & Topics revision
 
  Key Features:
 •     	Flexible Timings
@@ -37,7 +37,7 @@ Course Curriculum:
 •     	Placement Assistance
 
 About MindMajix:
-MindMajix is the largest provider of high quality online training courses. It is conceptualized and initiated by several multidisciplinary and ingenious software technocrats having a combined experience of more than 10 yrs in the industry.
+MindMajix is the largest provider of high quality online[training](http://mindmajix.com/pega-training)courses. It is conceptualized and initiated by several multidisciplinary and ingenious software technocrats having a combined experience of more than 10 yrs in the industry.
  
 For Free Demo Please Contact:
  
