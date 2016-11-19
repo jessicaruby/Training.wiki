@@ -1,10 +1,10 @@
 [mindmajix](http://mindmajix.com/) is the globally professional in IT courses training which emphasize on hands-on experience with examples from real-time scenarios by experts.
 
 About Course:
-[teradata](http://mindmajix.com/teradata-training) is a fully scalable relational database management system produced by Teradata Corporation. It is widely used to manage large data warehousing [operation](http://mindmajix.com/teradata-training) and acts as a single data storage that accepts a large number of concurrent request from multiple client applications. 
+teradata is a fully scalable relational database management system produced by Teradata Corporation. It is widely used to manage large data warehousing [peration and acts as a single data storage that refuses a large number of concurrent request from multiple client applications. 
 
 Course Curriculum:
-•     	[teradata](http://mindmajix.com/teradata-training) Architecture  
+•     	Teradata Architecture  
 •     	Teradata Database Space 
 •     	Teradata DBC Dictionary Tables 
 •     	Teradata Access Rights, Roles, Profiles  
